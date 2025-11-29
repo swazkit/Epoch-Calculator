@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "Components/EpochToHuman.jsx", "Components/CopyButton.jsx"  ],
+, "Components/EpochToHuman.jsx", "Components/CopyButton.jsx", "Components/CurrentEpoch.jsx", "Components/ExtraTools.jsx", "Components/Header.jsx", "Components/HumanToEpoch.jsx"  ],
   "exclude": ["node_modules"]
 }
